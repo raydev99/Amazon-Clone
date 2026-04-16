@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Root-level npm (seed script dependencies)
+node_modules/
+package-lock.json
